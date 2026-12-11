@@ -1177,5 +1177,20 @@
   "approach": "unknown",
   "src": "our domain probe",
   "thumb": "thumbs/isometric-istanbul-day-night-istanbul.webp"
+ },
+ {
+  "city": "Chicago",
+  "country": "United States",
+  "title": "tiny chicago",
+  "url": "https://tinychicago.com/",
+  "author": "Pranav Karra",
+  "date": "2026-11-25",
+  "lat": 41.882,
+  "lon": -87.627,
+  "desc": "Downtown Chicago as one isometric illustrated map that turns between eight headings in 3D, painted by image models from Google's 3D map.",
+  "approach": "finetune",
+  "src": "maker submission",
+  "wip": true,
+  "thumb": "thumbs/chicago.webp"
  }
 ]
